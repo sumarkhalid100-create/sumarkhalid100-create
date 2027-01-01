@@ -11,7 +11,7 @@ I study Artificial Intelligence at SZABIST in Karachi, and I build security tool
 | [**Web Vulnerability Scanner**](https://github.com/sumarkhalid100-create/Syntecxhub_Web_Vulnerability_Scanner) | Crawls a site and tests its forms for reflected XSS |
 | [**Encrypted File Transfer**](https://github.com/sumarkhalid100-create/Syntecxhub_Encrypted_File_Transfer) | Encrypts files before upload, so the server never sees the contents |
 | [**Encrypted Chat App**](https://github.com/sumarkhalid100-create/Syntecxhub_Encrypted_Chat_App) | Group chat where the server relays messages it cannot read |
-| [**Port Scanner**](https://github.com/sumarkhalid100-create/Syntecxhub_Port_Scanner) | Checks many TCP ports at once using a thread pool |
+| [**Port Scanner**](https://github.com/sumarkhalid100-create/Syntecxhub_Port_Scanner) | Checks many TCP ports at once using threads |
 
 ## AI and systems projects
 
