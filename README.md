@@ -19,6 +19,7 @@ I study Artificial Intelligence at SZABIST in Karachi, and I build security tool
 |---|---|---|
 | [**AquaGuard**](https://github.com/sumarkhalid100-create/AquaGuard-ML) | Detects leaks in water networks. I was the ML engineer in a team of four. ROC AUC 0.88 on unseen 2019 data | XGBoost, scikit-learn, Streamlit |
 | [**AI Job Search Agent**](https://github.com/sumarkhalid100-create/AI-Job-Search-Agent) | Answers questions from your CV and ranks matching jobs. I worked on job-board integration and testing in a team of four | RAG, ChromaDB, Groq |
+| [**RAFTAAR**](https://github.com/sumarkhalid100-create/RAFTAAR) | Books, dispatches and routes parcels across 24 Karachi zones. I worked mainly on the data structures in a team of two | C++17 |
 | **Vortex Remote** | Controls a computer from a browser. Built with a classmate | Flask-SocketIO, OpenCV |
 | **Smart Parking Counter** | Shows free parking spaces on a working hardware prototype. Team of four | 8051 Assembly, AT89C52 |
 
