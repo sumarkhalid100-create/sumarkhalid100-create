@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-label="Syed Umar Khalid. AI student, cybersecurity.">
+<defs><radialGradient id="g" cx="79%" cy="50%" r="45%"><stop offset="0" stop-color="#0E3A4C"/><stop offset="1" stop-color="#0A1422"/></radialGradient></defs>
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.n{animation:p 6s ease-in-out infinite}
+.f{stroke-dasharray:6 150;animation:f 7s linear infinite}
+@keyframes p{50%{opacity:.45}}
+@keyframes f{from{stroke-dashoffset:156}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.n,.f{animation:none}.f{opacity:0}}
+</style>
+<rect width="1280" height="340" rx="14" fill="url(#g)"/>
+<path d="M1010 28 L1158 72 V165 C1158 240 1095 288 1010 314 C925 288 862 240 862 165 V72 Z" fill="#0A1422" fill-opacity=".45" stroke="#3FC6DC" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#3FC6DC" stroke-opacity=".22">
+<path d="M900 110L973 80"/>
+<path d="M900 110L973 135"/>
+<path d="M900 110L973 190"/>
+<path d="M900 110L973 240"/>
+<path d="M900 165L973 80"/>
+<path d="M900 165L973 135"/>
+<path d="M900 165L973 190"/>
+<path d="M900 165L973 240"/>
+<path d="M973 80L1047 80"/>
+<path d="M973 80L1047 135"/>
+<path d="M973 80L1047 190"/>
+<path d="M973 80L1047 240"/>
+<path d="M973 135L1047 80"/>
+<path d="M973 135L1047 135"/>
+<path d="M973 135L1047 190"/>
+<path d="M973 135L1047 240"/>
+<path d="M973 190L1047 80"/>
+<path d="M973 190L1047 135"/>
+<path d="M973 190L1047 190"/>
+<path d="M973 190L1047 240"/>
+<path d="M973 240L1047 80"/>
+<path d="M973 240L1047 135"/>
+<path d="M973 240L1047 190"/>
+<path d="M973 240L1047 240"/>
+<path d="M1047 80L1120 110"/>
+<path d="M1047 80L1120 165"/>
+<path d="M1047 135L1120 110"/>
+<path d="M1047 135L1120 165"/>
+<path d="M1047 190L1120 110"/>
+<path d="M1047 190L1120 165"/>
+<path d="M1047 240L1120 110"/>
+<path d="M1047 240L1120 165"/>
+</g><g stroke="#A5F0FA" stroke-width="2" stroke-linecap="round" fill="none">
+<path class="f" style="animation-delay:-0.9s" d="M900 110L973 135"/>
+<path class="f" style="animation-delay:-4.5s" d="M900 165L973 135"/>
+<path class="f" style="animation-delay:-1.1s" d="M973 80L1047 135"/>
+<path class="f" style="animation-delay:-4.7s" d="M973 135L1047 135"/>
+<path class="f" style="animation-delay:-1.3s" d="M973 190L1047 135"/>
+<path class="f" style="animation-delay:-4.9s" d="M973 240L1047 135"/>
+<path class="f" style="animation-delay:-1.5s" d="M1047 80L1120 165"/>
+<path class="f" style="animation-delay:-5.1s" d="M1047 190L1120 165"/>
+</g><g fill="#3FC6DC">
+<circle class="n" style="animation-delay:-0.0s" cx="900" cy="110" r="6.5"/>
+<circle class="n" style="animation-delay:-1.3s" cx="900" cy="165" r="6.5"/>
+<circle class="n" style="animation-delay:-2.6s" cx="973" cy="80" r="6.5"/>
+<circle class="n" style="animation-delay:-3.9s" cx="973" cy="135" r="6.5"/>
+<circle class="n" style="animation-delay:-5.2s" cx="973" cy="190" r="6.5"/>
+<circle class="n" style="animation-delay:-0.5s" cx="973" cy="240" r="6.5"/>
+<circle class="n" style="animation-delay:-1.8s" cx="1047" cy="80" r="6.5"/>
+<circle class="n" style="animation-delay:-3.1s" cx="1047" cy="135" r="6.5"/>
+<circle class="n" style="animation-delay:-4.4s" cx="1047" cy="190" r="6.5"/>
+<circle class="n" style="animation-delay:-5.7s" cx="1047" cy="240" r="6.5"/>
+<circle class="n" style="animation-delay:-1.0s" cx="1120" cy="110" r="6.5"/>
+<circle class="n" style="animation-delay:-2.3s" cx="1120" cy="165" r="6.5"/>
+</g>
+<text x="72" y="172" font-size="62" font-weight="600" fill="#F2F7FA">Syed Umar Khalid</text>
+<text x="74" y="222" font-size="27" fill="#8FDCE9">AI student. Cybersecurity builder.</text>
+</svg>
