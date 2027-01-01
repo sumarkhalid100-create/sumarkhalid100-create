@@ -2,7 +2,7 @@
 
 I study Artificial Intelligence at SZABIST in Karachi, and I build security tools and machine learning projects. In 2026 I completed a remote cybersecurity internship at Syntecxhub.
 
-[LinkedIn](https://www.linkedin.com/in/umarkhalid10)
+[Website](https://sumarkhalid100-create.github.io) &nbsp; [LinkedIn](https://www.linkedin.com/in/umarkhalid10)
 
 ## Security tools
 
@@ -17,8 +17,8 @@ I study Artificial Intelligence at SZABIST in Karachi, and I build security tool
 
 | Project | What it does | Built with |
 |---|---|---|
-| **AquaGuard** | Detects leaks in water networks. I was the ML engineer in a team of four. ROC AUC 0.88 on unseen 2019 data | XGBoost, scikit-learn, Streamlit |
-| **AI Job Search Agent** | Answers questions from your CV and ranks matching jobs. I worked on job-board integration and testing in a team of four | RAG, ChromaDB, Groq |
+| [**AquaGuard**](https://github.com/sumarkhalid100-create/AquaGuard-ML) | Detects leaks in water networks. I was the ML engineer in a team of four. ROC AUC 0.88 on unseen 2019 data | XGBoost, scikit-learn, Streamlit |
+| [**AI Job Search Agent**](https://github.com/sumarkhalid100-create/AI-Job-Search-Agent) | Answers questions from your CV and ranks matching jobs. I worked on job-board integration and testing in a team of four | RAG, ChromaDB, Groq |
 | **Vortex Remote** | Controls a computer from a browser. Built with a classmate | Flask-SocketIO, OpenCV |
 | **Smart Parking Counter** | Shows free parking spaces on a working hardware prototype. Team of four | 8051 Assembly, AT89C52 |
 
